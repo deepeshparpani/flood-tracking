@@ -1,0 +1,52 @@
+cat << 'EOF' > .gitignore
+# -----------------------------
+# 1. Data & Archives (CRITICAL)
+# -----------------------------
+data/
+*.zip
+*.tar
+*.tar.gz
+*.tif
+*.tiff
+*.npy
+
+# -----------------------------
+# 2. Virtual Environments
+# -----------------------------
+presto_env/
+venv/
+env/
+.venv/
+
+# -----------------------------
+# 3. Model Checkpoints & Weights
+# -----------------------------
+*.pt
+*.pth
+*.ckpt
+best_urban_model.pth
+
+# -----------------------------
+# 4. Logs & Tracking
+# -----------------------------
+wandb/
+runs/
+*.log
+
+# -----------------------------
+# 5. Python & OS Caches
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.DS_Store?
+._*
+
+# -----------------------------
+# 6. IDEs
+# -----------------------------
+.vscode/
+.idea/
+.ipynb_checkpoints/
+EOF

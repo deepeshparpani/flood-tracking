@@ -1,0 +1,8 @@
+torch
+torchvision
+numpy
+rasterio
+geopandas
+einops
+tqdm
+wandb
